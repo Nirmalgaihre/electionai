@@ -1,20 +1,28 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
 
-# Run and deploy your AI Studio app
+# Election AI Nepal
 
-This contains everything you need to run your app locally.
+Election AI Nepal is an AI-powered application designed to provide insights and analysis based on political data from Nepal. The AI model has been trained on data from three major Nepali parties:
 
-View your app in AI Studio: https://ai.studio/apps/05d9d30b-e63d-49ca-b6bc-eceb6928aec4
+- **Communist Party of Nepal (Yemalé)**
+- **Nepali Congress**
+- **Rastriya Swatantra Party**
 
-## Run Locally
+This project allows users to interact with the AI to explore political trends, party positions, and election predictions.
 
-**Prerequisites:**  Node.js
+---
 
+## Features
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+- AI trained on multi-party political datasets from Nepal.
+- Interactive local web interface for political insights.
+- Easy setup using Node.js and Gemini API.
+
+---
+
+## Prerequisites
+
+- Node.js (v14+ recommended)
+- npm (comes with Node.js)
+- A Gemini API key for AI integration
+
+---

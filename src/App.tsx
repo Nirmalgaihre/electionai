@@ -151,14 +151,6 @@ export default function App() {
       history: "History",
       noHistory: "No history yet",
       whatCanIDo: "What can I do?",
-      localSetup: {
-        title: "Running Locally",
-        step1: "Install Node.js (v18+) and npm on your machine.",
-        step2: "Download the project files and run 'npm install' in the directory.",
-        step3: "Create a '.env.local' file and add your 'GEMINI_API_KEY'.",
-        step4: "Run 'npm run dev' to start the local server.",
-        note: "The app requires a valid Gemini API key to function."
-      },
       capabilities: {
         title: "What can Election AI do?",
         compare: "Compare party manifestos side-by-side on key issues like health, education, and economy.",
@@ -192,14 +184,6 @@ export default function App() {
       history: "इतिहास",
       noHistory: "अझै कुनै इतिहास छैन",
       whatCanIDo: "म के गर्न सक्छु?",
-      localSetup: {
-        title: "स्थानीय रूपमा चलाउँदै",
-        step1: "तपाईंको मेसिनमा Node.js (v18+) र npm स्थापना गर्नुहोस्।",
-        step2: "प्रोजेक्ट फाइलहरू डाउनलोड गर्नुहोस् र डाइरेक्टरीमा 'npm install' चलाउनुहोस्।",
-        step3: "'.env.local' फाइल बनाउनुहोस् र आफ्नो 'GEMINI_API_KEY' थप्नुहोस्।",
-        step4: "स्थानीय सर्भर सुरु गर्न 'npm run dev' चलाउनुहोस्।",
-        note: "एप चलाउनको लागि मान्य Gemini API कुञ्जी आवश्यक छ।"
-      },
       capabilities: {
         title: "निर्वाचन AI ले के गर्न सक्छ?",
         compare: "स्वास्थ्य, शिक्षा र अर्थतन्त्र जस्ता मुख्य मुद्दाहरूमा पार्टीका घोषणापत्रहरू तुलना गर्नुहोस्।",
