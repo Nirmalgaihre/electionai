@@ -1,0 +1,45 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  
+  --color-civic-50: #f8fafc;
+  --color-civic-100: #f1f5f9;
+  --color-civic-200: #e2e8f0;
+  --color-civic-300: #cbd5e1;
+  --color-civic-400: #94a3b8;
+  --color-civic-500: #64748b;
+  --color-civic-600: #475569;
+  --color-civic-700: #334155;
+  --color-civic-800: #1e293b;
+  --color-civic-900: #0f172a;
+  
+  --color-uml-red: #ed1c24;
+  --color-rsp-blue: #00adef;
+  --color-nc-green: #00a651;
+}
+
+@layer base {
+  body {
+    @apply bg-zinc-950 text-zinc-100 antialiased selection:bg-civic-500/30;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+.glass {
+  @apply bg-zinc-900/50 backdrop-blur-xl border border-white/10;
+}
+
+.custom-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+
+.custom-scrollbar::-webkit-scrollbar-track {
+  @apply bg-transparent;
+}
+
+.custom-scrollbar::-webkit-scrollbar-thumb {
+  @apply bg-zinc-800 rounded-full hover:bg-zinc-700 transition-colors;
+}
